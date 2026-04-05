@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name="Regression Suite" verbose="1" thread-count="1">
+
+    <test name="Login Tests">
+        <classes>
+            <class name="com.interviu.tests.LoginTests"/>
+        </classes>
+    </test>
+
+    <test name="Inventory Tests">
+        <classes>
+            <class name="com.interviu.tests.InventoryTests"/>
+        </classes>
+    </test>
+
+    <test name="Order Placement Tests">
+        <classes>
+            <class name="com.interviu.tests.OrdersTests"/>
+        </classes>
+    </test>
+
+</suite>
